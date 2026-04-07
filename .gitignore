@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Environment files - keep .env.example, ignore actual .env
+.env
+!.env.example
+frontend/.env
+!frontend/.env.example
+backend/.env
+!backend/.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test
+coverage/
+test-results/
+playwright-report/
+__screenshots__/
+
+# Cache
+.eslintcache
+*.timestamp-*-*.mjs
+
+# Temporary
+*.tmp
+*.temp
